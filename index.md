@@ -7,6 +7,7 @@ mathjax: true
 
 ---
 
+![@nasa-pds https://pw.lacounty.gov/swe/devilsgate/images/background/dg-2021.jpg @usgs San Bernardino how can you teach mayor Raman how you are los Angeles from the water stories ? @whitehouse @deptofwar](https://pw.lacounty.gov/swe/devilsgate/images/background/dg-2021.jpg)
 
 [@eu-cdse @esa browser.dataspace.copernicus.eu/?zoom=10&lat=34.0225&lng=-118.25684&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX185ihwlmYasEVeVuH0cSA8cXJkLNc%2Bk5u9tKxjVfGfJqmQSmDuc0UaibyE0oCR1IFmE4rzSLE8N4GUCANWA6Ub2pZn94izGD1WFwRpncwG9vMx3%2BkPy1c3P&datasetId=S2_L2A_CDAS&fromTime=2026-12-23T00%3A00%3A00.000Z&toTime=2026-12-23T23%3A59%3A59.999Z&layerId=8-NDSI&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers](https://browser.dataspace.copernicus.eu/?zoom=10&lat=34.0225&lng=-118.25684&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX185ihwlmYasEVeVuH0cSA8cXJkLNc%2Bk5u9tKxjVfGfJqmQSmDuc0UaibyE0oCR1IFmE4rzSLE8N4GUCANWA6Ub2pZn94izGD1WFwRpncwG9vMx3%2BkPy1c3P&datasetId=S2_L2A_CDAS&fromTime=2026-12-23T00%3A00%3A00.000Z&toTime=2026-12-23T23%3A59%3A59.999Z&layerId=8-NDSI&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
 <img   alt="2026-12-23-00_00_2026-12-23-23_59_Sentinel-2_L2A_NDSI" src="https://github.com/user-attachments/assets/39564ee1-3069-4ca0-a7f2-f8b05535ad3a" />
