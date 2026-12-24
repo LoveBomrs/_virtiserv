@@ -7,6 +7,278 @@ mathjax: true
 
 ---
 
+
+[@eu-cdse @esa browser.dataspace.copernicus.eu/?zoom=10&lat=34.0225&lng=-118.25684&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX185ihwlmYasEVeVuH0cSA8cXJkLNc%2Bk5u9tKxjVfGfJqmQSmDuc0UaibyE0oCR1IFmE4rzSLE8N4GUCANWA6Ub2pZn94izGD1WFwRpncwG9vMx3%2BkPy1c3P&datasetId=S2_L2A_CDAS&fromTime=2026-12-23T00%3A00%3A00.000Z&toTime=2026-12-23T23%3A59%3A59.999Z&layerId=8-NDSI&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers](https://browser.dataspace.copernicus.eu/?zoom=10&lat=34.0225&lng=-118.25684&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX185ihwlmYasEVeVuH0cSA8cXJkLNc%2Bk5u9tKxjVfGfJqmQSmDuc0UaibyE0oCR1IFmE4rzSLE8N4GUCANWA6Ub2pZn94izGD1WFwRpncwG9vMx3%2BkPy1c3P&datasetId=S2_L2A_CDAS&fromTime=2026-12-23T00%3A00%3A00.000Z&toTime=2026-12-23T23%3A59%3A59.999Z&layerId=8-NDSI&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+<img   alt="2026-12-23-00_00_2026-12-23-23_59_Sentinel-2_L2A_NDSI" src="https://github.com/user-attachments/assets/39564ee1-3069-4ca0-a7f2-f8b05535ad3a" />
+@nasa-jpl AV320250110t231219_003_L1B_RDN_3f4aef90_RDN_BROWSE
+<img   alt="AV320250110t231219_003_L1B_RDN_3f4aef90_RDN_BROWSE" src="https://github.com/user-attachments/assets/be69a576-a409-472d-9724-7fdef47dc5dc" />
+
+`This California beach town is being swallowed by the ocean. Residents doubt it can be saved` @latimes @newshour @nasa-jpl @eosdis-nasa
+[`danapoint`.org/Community/Beach-Road-Updates](https://www.danapoint.org/Community/Beach-Road-Updates)
+[@nasa-jpl facebook.com/latimes/posts/a-stretch-of-some-200-homes-in-south-orange-countys-dana-point-are-being-battere/1753823866784478/](https://www.facebook.com/latimes/posts/a-stretch-of-some-200-homes-in-south-orange-countys-dana-point-are-being-battere/1753823866784478/) /// 
+![ @latimes @CiTYOFLOSANGELES @la-county-isd @newshour @nasa-jpl @eosdis-nasa https://ca-times.brightspotcdn.com/dims4/default/5fa04a5/2147483647/strip/true/crop/4088x2725+0+170/resize/2000x1333!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F86%2F21%2Ffe8c79ce43d8b8646e9f9dd69632%2F1572262-me-hurricane-polo-capo-beach-ajs-08.jpg](https://ca-times.brightspotcdn.com/dims4/default/5fa04a5/2147483647/strip/true/crop/4088x2725+0+170/resize/2000x1333!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F86%2F21%2Ffe8c79ce43d8b8646e9f9dd69632%2F1572262-me-hurricane-polo-capo-beach-ajs-08.jpg)
+
+[@cityoflosangeles `codesample` codepen.io/editor/`RashardKElly`/pen/01a2a5f4-b3d8-7f98-8b26-6586d316286d](https://codepen.io/editor/RashardKElly/pen/01a2a5f4-b3d8-7f98-8b26-6586d316286d)
+<img alt="image" src="https://github.com/user-attachments/assets/3d0a8d3e-5b31-45be-b34c-19d8a4d5714b" />
+
+
+<img src="https://mars.nasa.gov/system/internal_resources/details/original/1684_PIA25965-Enhanced-web.jpg" > 
+
+[@foratlanta @gatech @ajcnews @blackgirlscode `Georgia News` @nasa-jpl war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/](https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/)
+
+![https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png](https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png) 
+
+![https://www.google.com/logos/doodles/2026/year-in-search-2026-6753651837111189.3-2xa.gif @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar @google](https://www.google.com/logos/doodles/2026/year-in-search-2026-6753651837111189.3-2xa.gif)
+
+<video controls loading="lazy" >
+
+<source src="https://archive.org/download/nasa-worldview-2026-nov-20-to-2026-nov-30/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+  
+<source src="https://github.com/Virtiserv000/virtiserv000.github.io/raw/refs/heads/master/assets/video/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+  
+</video>
+
+<img  alt="art002e031260_saw3_src_v01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/9a277dff-af04-4003-b0c8-e6c5080a9155" />
+
+## Lazy loading
+Lazy loading is a strategy to identify resources as non-blocking (non-critical) and load these only when needed. It's a way to shorten the length of the critical rendering path, which translates into reduced page load times. [@MDN `READ` @nasa-JPL @BLackgirlscode](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading)
+
+```html
+<video controls loading="lazy" >
+<source src="https://archive.org/download/nasa-worldview-2026-nov-20-to-2026-nov-30/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+<source src="https://github.com/Virtiserv000/virtiserv000.github.io/raw/refs/heads/master/assets/video/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+</video>
+```
+
+[@nasa-jpl EATON CANYON https://www.monroviaca.gov/your-government/eaton-fire](https://www.monroviaca.gov/your-government/eaton-fire) // @nasa-pds [@STATEOFCALiFORNiA cdec.water.ca.gov/dynamicapp/selectQuery](https://cdec.water.ca.gov/dynamicapp/selectQuery) // [@LA-county-isd Eaton Wash Dam and Reservoir Post-Fire Cleanout – June 2026 Project Update](https://pw.lacounty.gov/projects/eaton-wash-dam-post-fire-emergency-project/) // [Eaton Fire victims still wonder about lack of water during firefight @ktla @cityoflosangeles](https://ktla.com/news/california/wildfires/los-angeles-firestorm/l-a-firestorm-one-year-later-eaton-fire-victims-still-wonder-about-lack-of-water-during-firefight/) // [@natgeosociety @nasa Here's what really caused L.A. fire hydrants to run out of water](https://www.nationalgeographic.com/environment/article/los-angeles-wildfires-water-scarcity)
+
+
+
+[<video controls poster="https://media.defense.gov/2024/Jul/17/2003504898/2000/2000/0/240716-D-AF999-2001.PNG" src="https://d34w7g4gy10iej.cloudfront.net/video/2406/DOD_110409447/DOD_110409447-1024x576-2000k.mp4" />](https://d34w7g4gy10iej.cloudfront.net/video/2406/DOD_110409447/DOD_110409447-1024x576-2000k.mp4)
+
+
+
+![https://cdec.water.ca.gov/images/dwr-logo-new1.png](https://cdec.water.ca.gov/images/dwr-logo-new1.png) 
+[@nasa cdec.water.ca.gov/resapp/RescondMain](https://cdec.water.ca.gov/resapp/RescondMain)
+<img  alt="image" src="https://github.com/user-attachments/assets/74ee3acd-1213-404e-84bd-d971fcb47cdf" />
+
+[@CityOflosangeles @la-county-isd @usgs](https://share.google/aimode/WokcBiIrtliT9mq39) I'm trying to send [Supervisor Kathy Barger](https://lacounty.gov/government/board-of-supervisors/kathryn-barger/) the volume of our resiviors during the [fires](https://ra5hard.github.io/2026/09/30/Los-Angeles-County-Fire_Data.html) but get this message `404 PAGE NOT FOUND: https://waterdata.usgs.gov/nj/nwis/current/?type=lake&group_key=basin_cd ` @nasa-jpl @eosdis-nasa hi @blackgirlscode Page not found: [ @doi-do /nj/nwis/current/?type=lake&group_key=basin_cd](https://waterdata.usgs.gov/nj/nwis/current/?type=lake&group_key=basin_cd)
+
+![https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005568/Overview_HD.png @CityOflosangeles @la-county-isd @usgs](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005568/Overview_HD.png) 
+
+### Southern California Oil Field
+[link](https://airbornescience.nasa.gov/image/Southern_California_Oil_Field)
+![@la-county-isd @cityoflosangeles](https://airbornescience.nasa.gov/sites/default/files/styles/large/public/images/Kern%20River%20Oil%20Field_0.jpg?itok=ZkDYBaQR)
+
+### @CityOfLosAngeles [EMAiL](https://mail.google.com/mail/u/0/#sent/KtbxLthpxvvgmbplKKZnXkHxsWqrPWbMWg)
+@douglas.j.newman@nasa.gov
+i went to the central library and some of the places around skid row to drop off this book, because due to the network segmentation many of the public services are over burdoned and your predecessor Bill Nelson left a directive to  move info that link services for fire victims . . . the library staff was uncomfortable accepting it, maybe i went about it the wrong way. @local@ocregister.com  I want to say im sorry for saying they dont know the law... they dont, but its dns!  [https://lacounty.gov/newsroom/public-information/guide-to-county-services/](https://lacounty.gov/newsroom/public-information/guide-to-county-services/) [@saccounty @la-county-isd](mailto:@Secretary.Weber@sos.ca.gov) the city of la is an annex of the county that is becoming far too siloed and the quality of life is being affected @contact.lapdonline@lapd.online @doja.cat@gmail.com [@foratlanta @ajcnews](mailto:lanajharris@gmail.com) @ThirdDistrict@bos.lacounty.gov ----------- @library@southpasadenaca.gov [https://www.senate.ca.gov/system/files/2026-04/2025-26_california_and_us_constitution.pdf](https://www.senate.ca.gov/system/files/2026-04/2025-26_california_and_us_constitution.pdf)
+
+<img   alt="image  @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/20a37909-fbc0-4a44-9475-d26437a71911" />
+
+![https://lasd.org/wp-content/uploads/2019/02/LASD-grve-small-square_rev.png   @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar  ](https://lasd.org/wp-content/uploads/2019/02/LASD-grve-small-square_rev.png)
+![https://  @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar  lapdonlinestrgeacc.blob.core.usgovcloudapi.net/lapdonlinemedia/LAPD-Badge-Logo-TEST-2-649a1bc2cfefb.png](https://lapdonlinestrgeacc.blob.core.usgovcloudapi.net/lapdonlinemedia/LAPD-Badge-Logo-TEST-2-649a1bc2cfefb.png)
+
+## @nasa-jpl : History of Devil's Gate Dam & Reservoir [Read](https://pw.lacounty.gov/swe/devilsgate/history)
+<img  alt="image  @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/bc56018b-4238-4ac4-a993-80ae3e66ece4" />
+
+
+[MAP -  https://dashboard.waterdata.usgs.gov/app/nwd/en/?aoi=bbox]( https://dashboard.waterdata.usgs.gov/app/nwd/en/?aoi=bbox-%5B-118.20198%2C34.16822%2C-118.12727%2C34.20952%5D&view=%7B%22basemap%22%3A%22EsriUsaTopo%22%2C%22bounds%22%3A%22-118.20198094738885%2C34.168218809004145%2C-118.12727227675254%2C34.20951961584576%22%2C%22insetMap%22%3Afalse%2C%22panel%22%3A%7B%22id%22%3A%22ViewerLayers%22%2C%22open%22%3Atrue%2C%22checkbox%22%3A%220%2C10%2C13%2C17%2C18%2C21%2C22%2C23%22%2C%22hiddenSubgroup%22%3A%22%22%2C%22range%22%3A%220%3A1.0%2C1%3A1.0%2C2%3A1.0%2C3%3A1.0%2C4%3A1.0%2C5%3A1.0%2C6%3A1.0%2C7%3A1.0%2C8%3A0.8%2C9%3A0.3%2C10%3A0.5%2C11%3A0.5%2C12%3A0.5%2C13%3A0.5%2C14%3A0.5%2C15%3A0.5%2C16%3A0.5%2C17%3A1.0%2C18%3A1.0%2C19%3A1.0%2C20%3A1.0%22%2C%22select%22%3A%220%3A0%2C1%3A0%2C2%3A0%2C3%3A0%2C4%3A0%2C5%3A0%2C6%3A0%2C7%3A0%2C8%3A0%2C9%3A0%2C10%3A1%2C11%3A0%2C12%3A0%2C13%3A0%2C14%3A0%2C15%3A0%2C16%3A0%2C17%3A0%2C18%3A0%2C19%3A0%22%7D%7D ) 
+[https://waterdata.usgs.gov/monitoring-location/USGS-11098000/#period=P7D&dataTypeId=continuous-00060-0&showMedian=true&showFieldMeasurements=true](https://waterdata.usgs.gov/monitoring-location/USGS-11098000/#period=P7D&dataTypeId=continuous-00060-0&showMedian=true&showFieldMeasurements=true)
+![https://pw.lacounty.gov/lib/hf/img/dpw-script-white.svg @cityoflosangeles](https://pw.lacounty.gov/lib/hf/img/dpw-script-white.svg)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/ffb759a9-03c1-4fa3-b33d-f8a1ab6f3174" />
+
+![ @usgs @doi-do @nasa-jpl https://pw.lacounty.gov/swe/devilsgate/images/background/2011-03.jpg](https://pw.lacounty.gov/swe/devilsgate/images/background/2011-03.jpg) 
+![https://pw.lacounty.gov/swe/devilsgate/images/background/2009.jpg](https://pw.lacounty.gov/swe/devilsgate/images/background/2009.jpg)
+
+<img  alt="PalisadesArroyoSeco-19 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/044110db-eae2-4455-b4dd-936ac7a5ed50" />
+
+<img   alt="PalisadesArroyoSeco-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/80886437-7dcf-4e6f-9f05-6b242f0a432b" />
+<img  alt="PalisadesArroyoSeco-1 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar 1" src="https://github.com/user-attachments/assets/e270e5e4-f7f7-4f08-9230-388cb4f7288c" />
+<img   alt="PalisadesArroyoSeco-15 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/7bef30b9-010c-488e-8c1b-d3b08da4326f" />
+<img  alt="PalisadesArroyoSeco-16 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/0e24655c-21c6-40ba-a111-69f2aab030d1" />
+<img   alt="PalisadesArroyoSeco-02 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/37e85733-1d9a-45f6-93d2-a1cb0a7a45a8" />
+
+
+
+
+
+<img   alt="PalisadesArroyoSeco-05" src="https://github.com/user-attachments/assets/58d025d3-3df2-479b-b1b4-1c2bd9276837" />
+
+<img   alt="image (1)-06" src="https://github.com/user-attachments/assets/1b2356d3-a0a9-432b-8718-33402562bfa8" />
+
+## Book Recs
+<img  alt="image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/0c146b87-520e-43e9-9aa5-564cdb87c02a" />
+<img   alt="image-05 image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/2f0aa944-2a20-4824-9711-4562eac8a1f5" />
+<img  alt="image (1)-15 image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/bb18b8fe-bfe9-4a40-babc-c5eed5d37f50" />
+<img   alt="image-08" src="https://github.com/user-attachments/assets/9555dd4d-0879-4c63-ba5a-2f8e30c46b70" />
+
+
+<img   alt="image (1)-17 image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/5b014c7f-3185-42f5-b89f-0117d3d6b9c7" />
+
+<img  alt="image (1)-09 image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/5e52720a-e499-4f8e-bffd-2dc0d284fea6" />
+
+
+
+[Perseverance](https://www.planetary.org/space-missions/perseverance) is a six-wheeled, nuclear-powered NASA Mars rover that landed in Jezero Crater on February 18, 2021, to search for signs of ancient microbial life and collect rock and soil samples. @google [ai](https://share.google/aimode/WF3kanCYbtCV37lIs) [1](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU), [2](/goto?url=CAESfQHEIkXXAQQleweyAfiFV0B0qiGvDdoEeXWNyQSY3rjkxwucshsJ-jMkg4gg3SfIE1zW-O61RuviHqX7cE-BOpnUglNYDxm3PtfK9e2Wi4O_HMoPygrU8aIst1MLOBlalzR2q5NC4lK4DJ7NrbaYwXSJIDZxw7kImM4PFKN3), [3](/goto?url=CAESbQHEIkXX4NBMQDZidfiWZTaK96tYbYKg913Ct-zEj-A0kQMBwqNGLU4-FrtaVG0LhiVtJaD12epH4CaHlXlZd89nJ0X20mVNMiM2EV37wr129JDNWUzY74V2P6bl2lorcdRZKU97RZ0EQUnhzMo)
+
+
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155696_191ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155696_191ECM_N0940000NCAM00501_01_295J01_1200.jpg)
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam @hulu @disney @blackgirlscode /NLF_2075_0851155612_194ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155612_194ECM_N0940000NCAM00501_01_295J01_1200.jpg)
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155545_285ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155545_285ECM_N0940000NCAM00501_01_295J01_1200.jpg)
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155478_895ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155478_895ECM_N0940000NCAM00501_01_295J01_1200.jpg)
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155399_237ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155399_237ECM_N0940000NCAM00501_01_295J01_1200.jpg) 
+
+### Mars Perseverance Sol 2075: Left Navigation Camera (Navcam)
+This image was acquired on Dec. 21, 2026 (Sol 2075) at the local mean solar time of 14:46:29.
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLG_2075_0851155987_300ECM_N0940000NCAM00500_00_2I4J01_800.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLG_2075_0851155987_300ECM_N0940000NCAM00500_00_2I4J01_800.jpg) 
+
+
+
+Mission & Current Status @google [ai](https://share.google/aimode/WF3kanCYbtCV37lIs)
+
+• Built by: NASA-PDS 's Jet Propulsion Laboratory (nasa-JPL) in Pasadena, @STATEOFCalifornia, as part of the Mars 2020 mission (projected cost roughly $2.7B–$2.8B). [1](/goto?url=CAESXwHEIkXXWIuMhITzEizwqN1YW0B_SDv8YYZhpCqE0e3TjIpmnfVUgBYmmx58IBo-SzoL9enMpqvUOhgLVFqdNAcAbD7REkqofAnzJpw_o53MnP2ya-PpKwZ03KJUZoCA), [2](/goto?url=CAESYwHEIkXXCrtfzY2SdGVD3HXDPYgRZWXK3OudzNIQq1gpZYyPmrkuZmCHKODR9aTMgRYri0sD120vhtuX2vVvUR4RoAPcM3Q9dd0ouO6CZ1wpTddXtQs_OJQj0j0Hthz-6OL30g), [3](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU), [4](/goto?url=CAESbQHEIkXX4NBMQDZidfiWZTaK96tYbYKg913Ct-zEj-A0kQMBwqNGLU4-FrtaVG0LhiVtJaD12epH4CaHlXlZd89nJ0X20mVNMiM2EV37wr129JDNWUzY74V2P6bl2lorcdRZKU97RZ0EQUnhzMo)
+• Distance & scale: About 28.14 miles (45.28 km) driven as of Sol 2072; weighs 2,260 lb (1,025 kg) and runs on a 110-watt MMRTG power source. [1](/goto?url=CAESfQHEIkXXAQQleweyAfiFV0B0qiGvDdoEeXWNyQSY3rjkxwucshsJ-jMkg4gg3SfIE1zW-O61RuviHqX7cE-BOpnUglNYDxm3PtfK9e2Wi4O_HMoPygrU8aIst1MLOBlalzR2q5NC4lK4DJ7NrbaYwXSJIDZxw7kImM4PFKN3), [2](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU)
+• Recent operations: Returned to normal primary UHF radio operations in December 2026 after resolving an October 30 anomaly, resuming science transmissions. [1](/goto?url=CAEScAHEIkXXrHOj65zFs2TubTZJ8viExuPmv5xkH8JFhjtL7V4Ov4bpnSiSc97hCCyY61fQQD5JLgvXULcwcYJzE2foIYv-44B60kpSzX3vSEqXA9jV7prw-DoLt929RZcaefTD5kTiOksZPIFmT4k8vsk)
+• Explore more: Check raw images, traverse animations, and mission updates on the NASA Science Mars 2020: Perseverance Rover page, or technical specs on Wikipedia's Perseverance (rover) entry. [1](/goto?url=CAEScAHEIkXXrHOj65zFs2TubTZJ8viExuPmv5xkH8JFhjtL7V4Ov4bpnSiSc97hCCyY61fQQD5JLgvXULcwcYJzE2foIYv-44B60kpSzX3vSEqXA9jV7prw-DoLt929RZcaefTD5kTiOksZPIFmT4k8vsk), [2](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU)
+
+Key Discoveries & Tech Demos
+
+• Potential biosignature: Its "Sapphire Canyon" core from the rock "Cheyava Falls" showed organic material, water history, and clues validated in Nature (September 2025) as potential biosignatures needing further study. [1](/goto?url=CAEScAHEIkXXrHOj65zFs2TubTZJ8viExuPmv5xkH8JFhjtL7V4Ov4bpnSiSc97hCCyY61fQQD5JLgvXULcwcYJzE2foIYv-44B60kpSzX3vSEqXA9jV7prw-DoLt929RZcaefTD5kTiOksZPIFmT4k8vsk)
+• Ingenuity helicopter: Hitchhiked to Mars and completed 72 flights—the first powered flights on another planet—before retiring in January 2024. [1](/goto?url=CAEShwEBxCJF19vIgvAF_Wfs7XuWNw8Ssr41eL1TTnKz6oLrZUNT6u-W7ezOMYRRxGE0EPqQnLOu4QDc6mQLZD8ko254DWBglkrSI2TnuM7Wz-HB-7ZtHxI9Y8bRKuCem-4amkuZAUGLAdgxcSwsFIcZzv_zNVNTJGefBDF-GFQMDz07_s2P2wUSoPc), [2](/goto?url=CAESbQHEIkXX4NBMQDZidfiWZTaK96tYbYKg913Ct-zEj-A0kQMBwqNGLU4-FrtaVG0LhiVtJaD12epH4CaHlXlZd89nJ0X20mVNMiM2EV37wr129JDNWUzY74V2P6bl2lorcdRZKU97RZ0EQUnhzMo), [3](/goto?url=CAESXwHEIkXXWIuMhITzEizwqN1YW0B_SDv8YYZhpCqE0e3TjIpmnfVUgBYmmx58IBo-SzoL9enMpqvUOhgLVFqdNAcAbD7REkqofAnzJpw_o53MnP2ya-PpKwZ03KJUZoCA)
+• MOXIE: Generated oxygen from Mars' carbon dioxide atmosphere in a technology demo that wrapped in September 2023. [1](/goto?url=CAEShwEBxCJF19vIgvAF_Wfs7XuWNw8Ssr41eL1TTnKz6oLrZUNT6u-W7ezOMYRRxGE0EPqQnLOu4QDc6mQLZD8ko254DWBglkrSI2TnuM7Wz-HB-7ZtHxI9Y8bRKuCem-4amkuZAUGLAdgxcSwsFIcZzv_zNVNTJGefBDF-GFQMDz07_s2P2wUSoPc)
+• Sample caching: Drills and seals cores for potential future return to Earth. [1](/goto?url=CAEShwEBxCJF1-kaxU-n7g4gSk92Oq6mbMj_1oFbRbZqM4XRkdXWhRtAOTXC6Pyks2YT1t8Hd51q--cSn-x6LFECbvPiQ97O90KB5uvR8NN4OdfUj1gKkgcZuylvycd-8i-eZnoLgc0ujAau9XrW9Rnfa8HLDdJU699hskSrCnovrBsibP53SZykquQ), [2](/goto?url=CAESXwHEIkXXWIuMhITzEizwqN1YW0B_SDv8YYZhpCqE0e3TjIpmnfVUgBYmmx58IBo-SzoL9enMpqvUOhgLVFqdNAcAbD7REkqofAnzJpw_o53MnP2ya-PpKwZ03KJUZoCA), [3](/goto?url=CAESfQHEIkXXAQQleweyAfiFV0B0qiGvDdoEeXWNyQSY3rjkxwucshsJ-jMkg4gg3SfIE1zW-O61RuviHqX7cE-BOpnUglNYDxm3PtfK9e2Wi4O_HMoPygrU8aIst1MLOBlalzR2q5NC4lK4DJ7NrbaYwXSJIDZxw7kImM4PFKN3)
+If you want to dig in further, tell me which angle matters most:
+Landing & EDL ("seven minutes of terror" and Jezero Crater)Comparison to Curiosity or OpportunityCost & twin rover (JPL testbed and lunar concepts) 
+
+
+## The uncomfortable truth about vibe coding
+February 17, 2026: [Todd Wardzinski](https://developers.redhat.com/author/todd-wardzinski)
+Related topics:[Artificial intelligence](https://developers.redhat.com/topics/ai-ml) , [Developer productivity](https://developers.redhat.com/topics/developer-productivity) @cityoflosangeles @blackgirlscode @ForATlanta
+[@doug-newman-nasa @isro @cbs-news-data developers.redhat.com/articles/2026/02/17/uncomfortable-truth-about-vibe-coding?sc_cid=RHCTG0260000503555&mkt_tok=NDI3LVRCQy00NzQAAAGmOS7HaUBYXu_LN3zdv7-jtUwY7TAnPR56jiqOiSMWpZeRNhf03Z3G8iPWRt2-fVjs7uXnxoHULuW7ejGHn_hBtr-H0XA3UUX0CmA6MPS-S66HCuim](https://developers.redhat.com/articles/2026/02/17/uncomfortable-truth-about-vibe-coding?sc_cid=RHCTG0260000503555&mkt_tok=NDI3LVRCQy00NzQAAAGmOS7HaUBYXu_LN3zdv7-jtUwY7TAnPR56jiqOiSMWpZeRNhf03Z3G8iPWRt2-fVjs7uXnxoHULuW7ejGHn_hBtr-H0XA3UUX0CmA6MPS-S66HCuim)
+<img  alt="image" src="https://github.com/user-attachments/assets/0bbb1fbc-c509-4945-a7d5-efd7ec4b34f8" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/a31c8a79-1712-4c0b-a4ee-023e6a59caf4" />
+
+<img  alt="image @usgs @nasa " src="https://github.com/user-attachments/assets/0b9e32d9-468f-47b6-b6dc-2c67d7e3c694" />
+
+@weather-gov @nasa-jpl
+This is drought related [@usgs @nasa](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/assets/plots/GIOVANNI-GPM_3IMERGHHE_07_randomErrorY94Qxohp.kmz)
+
+![https://raw.githubusercontent.com/Virtiserv000/virtiserv000.github.io/refs/heads/master/assets/plots/GIOVANNI-outputsajkV7yD.png @eosdis-nasa @doug-newman-nasa](https://raw.githubusercontent.com/Virtiserv000/virtiserv000.github.io/refs/heads/master/assets/plots/GIOVANNI-outputsajkV7yD.png) 
+
+[earth.google.com/web/ @nasa-jpl](https://earth.google.com/web/@35.35813103,-112.99879163,1520.89724484a,2151951.14307404d,35y,0h,0t,0r/data=CgRCAggBMikKJwolCiExVWkxbEJtcGZxRGRENVJGeDZKb3JLdWo5NEJnWURPVjUgAToDCgEwQgIIAEoICNClwpsBEAE?utm_source=google&utm_medium=cpc&utm_campaign=earth26_pmax_projectcreation_genAI&utm_content=pmax_earthweb&gclsrc=aw.ds&gad_source=1&gad_campaignid=24579624191&gbraid=0AAAAAD7yuMvgX_GQan7ECt2WoC71APqjH&gclid=CjwKCAiAuaPZBhBXEiwAYNuvuurN0cE3VcBxnD0KDYMaClL7AWk9m9BOCkrCsFzAmx1ib_9PsQ8PrRoCulcQAvD_BwE)
+<img  alt="image" src="https://github.com/user-attachments/assets/55d32ddc-788c-4f52-838b-417ea51a12f9" />
+
+## Helpful Linux Commands [Admin 101]
+[@redhatofficial @NAsa-PDS @dataDESK](https://www.crenshawhs.org/) [redhat.com/en/interactive-labs/enterprise-linux](https://www.redhat.com/en/interactive-labs/enterprise-linux)
+@redhatofficial I had to run [yum](https://share.google/aimode/vBpwvM7PEqRFu7wVj) to install [stress-ng](https://manpages.debian.org/testing/stress-ng/stress-ng.1.en.html) [[a.i.](https://share.google/aimode/5N031i7yAPGzmbdP4)]]
+`You don't have permission to access "http://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_real_time/8/html/optimizing_rhel_8_for_real_time_for_low_latency_operation/assembly_stress-testing-real-time-systems-with-stress-ng_optimizing-rhel8-for-real-time-for-low-latency-operation" on this server.` - [@redhatofficial Link-docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_real_time/8/html/optimizing_rhel_8_for_real_time_for_low_latency_operation/assembly_stress-testing-real-time-systems-with-stress-ng_optimizing-rhel8-for-real-time-for-low-latency-operation @isro @nasa-pds _insight](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_real_time/8/html/optimizing_rhel_8_for_real_time_for_low_latency_operation/assembly_stress-testing-real-time-systems-with-stress-ng_optimizing-rhel8-for-real-time-for-low-latency-operation)
+<img  alt="image" src="https://github.com/user-attachments/assets/680b7457-3f7b-43d4-b59e-39b53df8f979" />
+
+[@BLACKGiRLSCODE @CiTYOFLOSANGELES - _For CrenShaw_ https://zero.rhdp.net/lab/zt-rhelbu.zt-helpful-commands.prod](https://zero.rhdp.net/lab/zt-rhelbu.zt-helpful-commands.prod)
+[@NASA @DEPTOFWAR @BLACKGiRLSCODE @HULU @DisNEY @Cbs-NEWS-data copy.sh/v86/](https://copy.sh/v86/)
+<img   alt="image" src="https://github.com/user-attachments/assets/9f42d295-7b9b-49ae-9bab-1cca7ff4cc31" />
+
+![https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_color_on-black.svg](https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_color_on-black.svg)
+
+[@CityOFLOSANGELEs holly Mitchell WebSafeFontSampler https://codepen.io/Virtiserv000/pen/GgmVgKx](https://codepen.io/Virtiserv000/pen/GgmVgKx)
+<img   alt="image" src="https://github.com/user-attachments/assets/1a838244-5b37-4c38-bc5b-19fdfd06fd63" />
+
+## @deptofwar here is our DNS @nasa-jpl
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| jpl.nasa.gov | 600 | 35.162.200.176 | 
+| jpl.nasa.gov | 600 | 35.160.65.171 | 
+| jpl.nasa.gov | 600 | 54.68.88.92 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| jpl.nasa.gov | 21600 | 67.231.155.103 | mxb-0020b901.gslb.pphosted.com. | 20 | 
+| jpl.nasa.gov | 21600 | 67.231.155.103 | mxa-0020b901.gslb.pphosted.com. | 20 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| jpl.nasa.gov | 21360 | a1-91.akam.net. | 
+| jpl.nasa.gov | 21360 | a14-67.akam.net. | 
+| jpl.nasa.gov | 21360 | a7-65.akam.net. | 
+| jpl.nasa.gov | 21360 | a2-67.akam.net. | 
+| jpl.nasa.gov | 21360 | a11-67.akam.net. | 
+| jpl.nasa.gov | 21360 | a8-65.akam.net. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| jpl.nasa.gov | 21600 | gm-pas.jpl.nasa.gov. | hostmaster.jpl.nasa.gov. | 2021101957 | 10800 | 3600 | 2419200 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| jpl.nasa.gov | "600" | "webexdomainverification.MFY6=5eb83660-8f20-4820-a8d4-cea60afbf98c" | 
+| jpl.nasa.gov | "600" | "iContact1389932" | 
+| jpl.nasa.gov | "600" | "MS=ms17220702" | 
+| jpl.nasa.gov | "600" | "apple-domain-verification=gyslrWod3yVFfroU" | 
+| jpl.nasa.gov | "600" | "apple-domain-verification=CrDyxQu4EXhG640s" | 
+| jpl.nasa.gov | "600" | "smartsheet-gov-site-validation=_k81IedpfEGHg3ymPBWe2tkcoUWfptWj" | 
+| jpl.nasa.gov | "600" | "autodesk-domain-verification=H9FrQrO-734hD9tlSeFb" | 
+| jpl.nasa.gov | "600" | "iContact1862074" | 
+| jpl.nasa.gov | "600" | "apple-domain-verification=ajJROzcyESiCet39" | 
+| jpl.nasa.gov | "600" | "08ffa807-da50-4759-b784-96971f49b061" | 
+| jpl.nasa.gov | "600" | "box-domain-verification=ff9fdfa2246d571fd99a42e933430aeb707f793f5263c72dcba8cd266714dba2" | 
+| jpl.nasa.gov | "600" | "beam-verification=bVjQvEm9t7GOWB77jDlQXnaFLbO4i7AfxYGCTrjLSHQt2R0O" | 
+| jpl.nasa.gov | "600" | "webexdomainverification.M979=4c83fc08-2e4f-4178-a2ac-9604ae1d1216" | 
+| jpl.nasa.gov | "600" | "amazonses:b6suq4INkZXiMBQq6EnylAa+hoVAbUkfwLWsPbuid9M=" | 
+| jpl.nasa.gov | "600" | "FFE6-E6AC-6BC0-C643-CD3A-C183-A312-F981" | 
+| jpl.nasa.gov | "600" | "webexdomainverification.433WA=8b55702b-23f2-40f8-aa94-3dec5654e1f8" | 
+| jpl.nasa.gov | "600" | "amazonses:patdoCCl2hO39ISRHQX8mmIYpX/BenOi1aM6r824/gI=" | 
+| jpl.nasa.gov | "600" | "mongodb-site-verification=BcS3xkTpGfzUYqP08TM3t0ywhxKMxCV3" | 
+| jpl.nasa.gov | "600" | "slack-domain-verification=43gtgnT7TSEA5A9vdR05r9scysFho5Gfk8qIysMK" | 
+| jpl.nasa.gov | "600" | "v=spf1 include:spfa.jpl.nasa.gov include:spfb.jpl.nasa.gov -all" | 
+
+# DS Records 
+
+| Name | TTL | Key Tag | Algorithm | Digest Type | Digest | 
+|------|-----|---------|-----------|-------------|--------|
+| jpl.nasa.gov | 21600 | 44764 | 8 | 2 | A46C6585A7B56BA6BE7B5786FD75E365A5A2850A4AD74A844D88CCD0E7DDF253 | 
+
+# DNSKEY Records 
+
+| Name | TTL | Algorithm ID | Protocol | Type | Key ID | Key | 
+|------|-----|--------------|----------|------|--------|-----|
+| jpl.nasa.gov | 7200 | 8 | 3 | ZSK | 29355 | "AwEAAff3dA3m1jh8nsJmUeuYAaFYR5GJoXYL9I7F6O5AYxMobkP9CUGm2/jMFoYh3NupFS61VwqzCeBR7Ww/LtVQQq5p8TmFeq5lud5Q//PCuxQ8JAUsVfk6h3xDAlbqnjoPEAFQ4iA7MCBiTlmZwDyeZ1rd8uPAExD8PARAa7Yj80tP" | 
+| jpl.nasa.gov | 7200 | 8 | 3 | KSK | 44764 | "AwEAAdQj3tBxWTcvLVYabByEIgN7Obxgfbx4SpBQWJv/QQ478GyefuoIaIe/2evpzdbDl8j+yp9eSJSVRqy0bW1QDre5PXLTLm0PgH26YXugWyGX2C95pnzkOSGKOnWoDO20VGryLctf7GZqHeheJufxEkt8xuhbupnXfn03MgjGHnwCh1JXYDCAVSaB6vY17ZLZrUTVZLzU2/yl9lwrBIKMolle5MHoTiKc0u4qi4evFtJMwq/MRFH1gtxNot0Lo4xa+PbKRXry24BAWWU33KODcDzdezHm5Ffz2df6R+4fChCf2nHhve9g0t44PVcaowqQKbXfi9RP3zPjZXNuXJExA60=" | 
+| jpl.nasa.gov | 7200 | 8 | 3 | ZSK | 16411 | "AwEAAbxrv4K7viuEVYrtFl11W96vHrmvkzA+POs161fYHud2fouWXIhHa5woBSqmwUTZxUV9h5RvW0u9Tqy7EAhWnqZMfxNS8AfXge7M6JF+xe7rG5FKL90eqrMMhB99mMznDOILVeN7iye3jXGRnYuIpwC4sdMrFLj4h78eTvq0skuZ" | 
+
+
+
+## LaCity.ORg @CityOFLosangeles
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.org | 21600 | 23.58.157.16 | 
+| lacity.org | 21600 | 23.58.157.13 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| lacity.org | 19776 | 172.253.157.26 | alt4.aspmx.l.google.com. | 10 | 
+| lacity.org | 19776 | 192.178.234.26 | alt1.aspmx.l.google.com. | 5 | 
+| lacity.org | 19776 | 192.178.223.26 | alt3.aspmx.l.google.com. | 10 | 
+| lacity.org | 19776 | 172.253.115.26 | aspmx.l.google.com. | 1 | 
+| lacity.org | 19776 | 172.253.116.26 | alt2.aspmx.l.google.com. | 5 | 
+
+
 [CURiOSiTY .CAT @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE](https://planetarydata.jpl.nasa.gov/img/data/msl/MSLHAZ_0XXX/CATALOG/MSL_MISSION.CAT)
 <img  alt="ezgif com-resize @cbs-news-data @newshour ezgif @whitehouse @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE @deptofwar om-resize  " src="https://github.com/user-attachments/assets/96c9973d-de26-486b-b993-7966159b913e" />
 
